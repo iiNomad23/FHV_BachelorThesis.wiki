@@ -18,7 +18,7 @@
     
 ## LanguageTool setup
 
-- LanguageTool Download:
+- LanguageTool Download:  
 https://languagetool.org/download/
 
 - LanguageTool settings:  
