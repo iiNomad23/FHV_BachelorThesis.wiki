@@ -21,6 +21,9 @@
 - LanguageTool Download:  
 https://languagetool.org/download/
 
+Unzip the lates version and copy the folder into e.g.:  
+C:\texlive\
+
 - LanguageTool settings:  
 
 ![languageToolConfig](https://github.com/iiNomad23/FHV_BachelorThesis/assets/93211011/8cae1e4c-b373-4ddb-a98e-6f19b846b6ee)
