@@ -22,7 +22,7 @@
 https://languagetool.org/download/
 
 Unzip the lates version and copy the folder into e.g.:  
-C:\texlive\
+`C:\texlive\`
 
 - LanguageTool settings:  
 
