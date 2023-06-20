@@ -26,4 +26,4 @@ Unzip the lates version and copy the folder into e.g.:
 
 - LanguageTool settings:  
 
-![image](https://github.com/iiNomad23/FHV_BachelorThesis/assets/93211011/63c99bf5-b64a-4129-a8d7-31ffcf358a46)
+![image](https://github.com/iiNomad23/FHV_BachelorThesis/assets/93211011/edaf0666-0eb2-461d-bb59-82132053968c)
