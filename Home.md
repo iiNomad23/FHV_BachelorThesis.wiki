@@ -21,7 +21,7 @@
 - LanguageTool Download:  
 https://languagetool.org/download/
 
-- Unzip the lates version and copy the folder into e.g.:  
+- Unzip the latest version and copy the folder into e.g.:  
 `C:\texlive\`
 
 - LanguageTool settings:  
